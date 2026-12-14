@@ -2,6 +2,9 @@
 
 Framework for displaying ads using SwiftUI
 
+> [!NOTE]
+> AdvertisementsUI is a demo project, built as a technical experiment. It may stop building or working at any time, for example after changes to the Google Mobile Ads SDK or to Xcode. Use it as a reference rather than as a dependency for production apps.
+
 ## Description
 
 With this library, you can display ads with simple SwiftUI code.
